@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: hotel-booking
+
+  # ---------- Database (H2 file DB: no install needed) ----------
+  datasource:
+    url: jdbc:h2:file:./data/hoteldb
+    username: sa
+    password: ""
+
+  h2:
+    console:
+      enabled: true
+
+  # ---------- JPA ----------
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+# ---------- OpenAPI / Swagger UI ----------
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha

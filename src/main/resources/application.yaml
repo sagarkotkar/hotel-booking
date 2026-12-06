@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: hotel-booking
+
+  # Default profile when none is given. Override with
+  #   SPRING_PROFILES_ACTIVE=dev   or   --spring.profiles.active=dev
+  profiles:
+    active: prod
