@@ -17,7 +17,7 @@ import org.springframework.context.annotation.Configuration;
  *   <li>UI:   {@code http://localhost:8080/swagger-ui.html}</li>
  *   <li>Spec: {@code http://localhost:8080/v3/api-docs}</li>
  * </ul>
- * Both paths are configured in {@code application.yaml} and are publicly reachable
+ * Both paths are configured in {@code application-prod.yaml} and are publicly reachable
  * (see {@code SecurityConfig}).
  */
 @Configuration
